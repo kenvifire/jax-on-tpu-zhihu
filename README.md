@@ -1,0 +1,27 @@
+# JAX on TPU 实战 / JAX on TPU in Practice
+
+知乎专栏「JAX on TPU 实战」的配套代码。从最小的例子开始，一步步写到在 TPU 上训练和部署一个小模型。每篇文章一个目录，代码都能直接运行。
+
+Companion code for my Zhihu series on JAX and TPU. It starts from the smallest examples and builds up to training and serving a small model on TPU. One folder per article, and every script runs as is.
+
+> 本系列只用公开文档、论文和开源代码，观点仅代表个人，与雇主无关。
+> This series uses only public docs, papers and open-source code. Views are my own and not my employer's.
+
+## 目录 / Contents
+
+| # | 主题 / Topic | 代码 / Code |
+| --- | --- | --- |
+| 01 | 为什么是 JAX：jit、grad、vmap / Why JAX: jit, grad and vmap | [01-jit-grad-vmap](01-jit-grad-vmap) |
+
+后续文章会陆续加入。/ More parts will be added as the series goes on.
+
+## 运行 / Running
+
+```bash
+pip install -r requirements.txt   # CPU
+# 在 TPU VM 上 / on a TPU VM:
+pip install -U "jax[tpu]"
+python 01-jit-grad-vmap/jit_grad_vmap.py
+```
+
+第一篇的代码在普通笔记本的 CPU 上就能跑通。/ Part 1 runs fine on a laptop CPU.
