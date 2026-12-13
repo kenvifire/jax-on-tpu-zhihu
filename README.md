@@ -13,6 +13,7 @@ Companion code for my Zhihu series on JAX and TPU. It starts from the smallest e
 | --- | --- | --- |
 | 01 | 为什么是 JAX：jit、grad、vmap / Why JAX: jit, grad and vmap | [01-jit-grad-vmap](01-jit-grad-vmap) |
 | 02 | XLA 到底对你的代码做了什么 / What XLA does to your code | [02-xla-compiled](02-xla-compiled) |
+| 03 | 从公开资料看 TPU 硬件 / TPU hardware from public sources | [03-tpu-hardware](03-tpu-hardware) |
 
 后续文章会陆续加入。/ More parts will be added as the series goes on.
 
@@ -24,6 +25,7 @@ pip install -r requirements.txt   # CPU
 pip install -U "jax[tpu]"
 python 01-jit-grad-vmap/jit_grad_vmap.py
 python 02-xla-compiled/xla_inside.py
+python 03-tpu-hardware/tpu_roofline.py
 ```
 
-前两篇的代码在普通笔记本的 CPU 上就能跑通。/ Parts 1 and 2 run fine on a laptop CPU.
+前三篇的代码在普通笔记本的 CPU 上就能跑通。/ Parts 1 to 3 run fine on a laptop CPU.
