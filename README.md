@@ -15,6 +15,7 @@ Companion code for my Zhihu series on JAX and TPU. It starts from the smallest e
 | 02 | XLA 到底对你的代码做了什么 / What XLA does to your code | [02-xla-compiled](02-xla-compiled) |
 | 03 | 从公开资料看 TPU 硬件 / TPU hardware from public sources | [03-tpu-hardware](03-tpu-hardware) |
 | 04 | 用 jax.sharding 和 shard_map 切分模型 / Sharding a model with jax.sharding and shard_map | [04-sharding](04-sharding) |
+| 05 | 用 MaxText 在 Cloud TPU VM 上训练小模型 / Training a small LLM with MaxText on a Cloud TPU VM | [05-maxtext](05-maxtext) |
 
 后续文章会陆续加入。/ More parts will be added as the series goes on.
 
@@ -29,5 +30,7 @@ python 02-xla-compiled/xla_inside.py
 python 03-tpu-hardware/tpu_roofline.py
 python 04-sharding/sharding.py
 ```
+
+第五篇用 MaxText，安装和运行方法见 [05-maxtext](05-maxtext)。/ Part 5 uses MaxText; see [05-maxtext](05-maxtext) for setup.
 
 前四篇的代码在普通笔记本的 CPU 上就能跑通，第四篇在 CPU 上模拟 8 个设备。/ Parts 1 to 4 run fine on a laptop CPU; part 4 simulates 8 devices.
